@@ -7,4 +7,4 @@ import type { SkinId } from './skins';
  * Any page can also preview another skin by adding ?skin=<id> to its address;
  * ?skin=default goes back to this one.
  */
-export const ACTIVE_SKIN: SkinId = 'fall';
+export const ACTIVE_SKIN: SkinId = 'twilight';

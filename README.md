@@ -49,7 +49,7 @@ The live game is at **https://kabingo.web.app**, on the `kabingo-72b5b` Firebase
 The game's look is a swappable **skin**. The live one is set by one line in `skin.config.ts`:
 
 ```ts
-export const ACTIVE_SKIN: SkinId = 'fall'; // or 'classic', 'twilight'
+export const ACTIVE_SKIN: SkinId = 'twilight'; // or 'classic', 'fall'
 ```
 
 Change it, push or merge to `master`, and the live site switches about a minute later.
